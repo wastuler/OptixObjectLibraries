@@ -1,0 +1,12 @@
+Name: AlphaNumeric panels
+Type: FolderType
+Children:
+- Class: Reference
+  Type: HasOwnedType
+  Target: g=dda8a4ffd5d90d341056391e4029824b
+- Class: Reference
+  Type: HasOwnedType
+  Target: g=4498f5c34be10709305ba600435528be
+- Class: Reference
+  Type: HasOwnedType
+  Target: g=ddbd31cfb08dd769d736c33270b15341

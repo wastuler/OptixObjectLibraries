@@ -1,0 +1,8 @@
+Name: SmartObjectTypes
+Type: FolderType
+Children:
+- Class: Reference
+  Type: HasOwnedType
+  Target: g=6eb3c761d551e5fe6b2307a021e5f0f7
+- Name: SmartObjectsRuntime
+  Type: NetLogic

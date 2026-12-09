@@ -1,0 +1,34 @@
+Name: Misc
+Type: ObjectLibraryProjectFolder
+Children:
+- File: Items/Items.yaml
+- File: Types/Types.yaml
+- File: Translations/Translations.yaml
+- File: AlarmTypes/AlarmTypes.yaml
+- Name: PasswordPolicy
+  Type: PasswordPolicy
+  Children:
+  - Name: MaximumPasswordAge
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: EnforcePasswordHistory
+    Type: BaseDataVariableType
+    DataType: Byte
+  - Name: MinimumPasswordAge
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: MinimumPasswordLength
+    Type: BaseDataVariableType
+    DataType: Byte
+- Name: Authentication
+  Type: PropertyGroup
+- Name: AlarmConfiguration
+  Type: PropertyGroup
+  Children:
+  - Name: BranchingEnabled
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: Localization
+  Type: PropertyGroup
+- Name: RuntimeOptimization
+  Type: PropertyGroup

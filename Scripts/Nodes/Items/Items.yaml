@@ -1,0 +1,539 @@
+Name: Items
+Type: FolderType
+Children:
+- Name: ChildrenCounter
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ChildrenCounterDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ChildrenCounterDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=c9fc807be5bd74fb5b0a2ba71d0c0cde
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "e88660ab1b9b581f769eeb36d0c0a945"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: AlarmNotificationLogic
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"AlarmNotificationLogicDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"AlarmNotificationLogicDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=98aae498b69da6f777934207bff4c0be
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "df11bd104ff09de7f31867e99d8d1bc3"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ClockLogic
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ClockLogicDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ClockLogicDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=a016ab98fa3637b942e838070cf96296
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "9996e8e9dc11a5c3e3631c6fb9425d2d"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ImportAndExportTranslations
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ImportAndExportTranslationsDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ImportAndExportTranslationsDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=ae90d01b6dbb4209ff452b8d0fea55e7
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "e7cab90d0ab7e8b5b02218e38bca9a0e"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ImportAndExportAlarms
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ImportAndExportAlarmsDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ImportAndExportAlarmsDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=df2bf49cac4db5d8a671bc1bcee91b79
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "a6ee1600e16a9f4277b3724d54711be5"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: RecipeControllerLegacy
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"RecipeControllerLegacyDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"RecipeControllerLegacyDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=8efd146c01b8b7fcb95e2a8f0ab89442
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "e47f30a87744c165eaada8724f1fa483"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: GenericTableExporter
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"GenericTableExporterDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"GenericTableExporterDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=b0dd3820053e5f3fd83efb236d6de85d
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "c23f147ab2c551bda6501c8bad3f1ec9"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: DataLoggerExporter
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"DataLoggerExporterDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"DataLoggerExporterDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=a6351f5568f13812eb47ece2ce548f02
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "c85ea2a2a38ceb1f69d250e09bc6f4d9"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: AlarmsHistoryExporter
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"AlarmsHistoryExporterDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"AlarmsHistoryExporterDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=0a5acef1a28fa5d50c1a315b75320eb4
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "c2477f7ab544386ce428afcd6f7c6d5d"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ImageRefresher
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ImageRefresherDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ImageRefresherDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=ba2014d1b9064d9aad3a32994e829ad9
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "12ca2612fa3a6052f1e1b87fdcedc40b"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: BackupAndRestoreTagValues
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"BackupAndRestoreTagValuesDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"BackupAndRestoreTagValuesDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=8959eaa0e4e903a4b93d7e0f65d0c2f1
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "0edb46c158d6109c126a7edb68234260"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ProjectOptimizer
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ProjectOptimizerDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ProjectOptimizerDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=296ab64b9d2645375959b8187dd79073
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "213f12b5273329e8a0c29f7dcf92303b"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ConstrainedVariablesVerifier
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ConstrainedVariablesVerifierDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ConstrainedVariablesVerifierDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=ee44a4c8bdcd826128aab50776ea4db8
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "6ccf6d45ea5798a56de8338dfe7dde1b"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: IdleTimeoutLogic
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"IdleTimeoutLogicDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"IdleTimeoutLogicDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=5a46ef20b3d5a274f196fab7c71f26a6
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "9819596a6fb88d10259fc8280ab8bb9b"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: EmailSenderLogic
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"EmailSenderDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"EmailSenderDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=07bc40f21f056c78ac36504b68f2a62f
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "bce2e18626fafec33b8147df15fe6d2a"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ZipUnzipLogic
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ZipUnzipLogicDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ZipUnzipLogicDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=a1abd9a84835dafea0db6218e871f593
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "77b7e8764ce3b2e79ba2b8ce5ab0d759"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: CSVToKeyValueConverter
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"CSVToKeyValueConverterDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"CSVToKeyValueDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=16d0ba0571f098b6fe6e0208bd49b1d2
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "4eb3150cdcf7229ecfc2c252819c7321"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: PeriodicActionLogic
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"PeriodicActionLogicDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"PeriodicActionLogicDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=012f82de3d1607d56b923051bf6cfeea
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "049794ec4cbbd80a8b479cea5bc3576d"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: FtpClientLogic
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"FtpClientLogicDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"FtpClientLogicDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=5731c6e202eec1bccb448b2bee7f4742
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "c4e0abaa7e74793c055979483b554147"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: FtpServerLogic
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"FtpServerLogicDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"FtpServerLogicDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=8bbad47d61fbc3a0f55f5ca0cd7cdee4
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "beeca82c72c3a39a5518d7152345766a"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: RESTApiClient
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"RESTApiClientDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"RESTApiClientDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=23ecfc3920c002848b5e59e095634fd8
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "6dffd8c85dd908ae3157cc77d4387dcc"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: PushAgent
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"PushAgentDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"PushAgentDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=b87d2c18c394ff530f51b08ad0e620f5
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "7995a3a54dc40907ac74ef81c13b880c"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: FromPlcToModel
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"FromPlcToModelDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"FromPlcToModelDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=6f546ef6916128d386c26b1d207bb909
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "ca08c3f9989e6a81fe78d8172b436a51"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ImportExportModelCSV
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ImportExportModelVariablesDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ImportExportModelVariablesDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=9da606ce57ff46ede930495bf8b8f14a
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "c6d188f2628314975bdfb95cd0b311e2"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ImportExportModbusTagCsvFile
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ImportExportModbusTagsDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ImportExportModbusTagsDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "12228df75f3c346c36d0f0e19e856840"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=80017ab3a6135e4dbb221b393196f97b
+- Name: VariablesSimulator
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"VariablesSimulatorDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"VariablesSimulatorDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "433da0e8a0cf026566eefa86cef75613"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=458882635f9a4ebbad4ee19ccda990fa
+- Name: FixAliasDynamicLinkMode
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"FixAliasDynamicLinkModeDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"FixAliasDynamicLinkModeDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "b25597dd07d71ee8980b858ec711a56a"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=dfe0d23b1f36d6ce96a924ceabd0c12d
+- Name: UnusedTranslationKeys
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"UnusedTranslationKeysDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"UnusedTranslationKeysDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "4ecc886710db27dcf55c6ed3a604fda9"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=9ffb70dee6cd7d4538028228c91e1934
+- Name: PanelLoaderToPlcTag
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"PanelLoaderToPlcTagDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"PanelLoaderToPlcTagDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "a281b4a40b86443b553a87ab7ec07cac"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=9cc05b9815d1224285eaa39dd8133b12
+- Name: DeviceSizingAnalyzer
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"DeviceSizingAnalyzerDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"DeviceSizingAnalyzerDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "08e33f01c356702071914168e5444673"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=eecc889fb3be51ddfa1a90cb83cb216c
+- Name: SmartObjects
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"SmartObjectsDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"SmartObjectsDescription"}
+  Children:
+  - Name: Thumbnail
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Value: "ns=14;%PROJECTDIR%/res/SmartObjectsDark.svg"
+  - Name: SmartObjects
+    Type: FolderType
+    Children:
+    - File: SmartObjectTypes/SmartObjectTypes.yaml
+    - Name: Status
+      Type: BaseDataVariableType
+      DataType: Int32
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "fab4918443444799bff8e6e6bd34f1a5"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ImportTagsSchneiderXsy
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ImportTagsSchneiderXsyDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ImportTagsSchneiderXsyDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "4e6301f472954c0c8ecb858e47f22e89"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=cdc9383ccef846efb899e9c24a8ffcea
+- Name: ImportAndExportRecipes
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":14,"TextId":"ImportAndExportRecipesDisplayName"}
+  Description: {"NamespaceIndex":14,"TextId":"ImportAndExportRecipesDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "fea5dfb517c76996ab7f46461d82f3b8"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=58a01f45c50d3f3e2d6f16ccf3b90fb9

@@ -1,0 +1,465 @@
+Name: Items
+Type: FolderType
+Children:
+- Name: ScalarToBitArrayConverter
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":20,"TextId":"ScalarToBitArrayConverterDisplayName"}
+  Description: {"NamespaceIndex":20,"TextId":"ScalarToBitArrayConverterDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=4e619025cec5584992ca3ebc809fedf6
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "fffcaa8af231cda2fa59b7a3503d7247"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: AlarmsWithEmailNotification
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":20,"TextId":"AlarmsWithEmailNotificationDisplayName"}
+  Description: {"NamespaceIndex":20,"TextId":"AlarmsWithEmailNotificationDescription"}
+  Children:
+  - Name: AlarmsWithEmailNotification
+    Type: FolderType
+    Children:
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=e218ecebf7cd82b058fbcd03137dd459
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=bced33d3eb396f8fc1c56bce4d70497e
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=638bb91b52dbb16301a948f09112b286
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=b6e6234496af1c7ea383e82b8a02c39f
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=219bf93076a8cbc3b7ea335b3b2041b0
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=64de67baa6c7953fe582a9dda137d211
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=4c795607d14cee49e122cc7998cb7daf
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "8a5cf95b8f88dd0e132d16bddf03d4cd"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: AuditEventLogger
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":20,"TextId":"AuditEventLoggerDisplayName"}
+  Description: {"NamespaceIndex":20,"TextId":"AuditEventLoggerDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=002dd4e8623ead889fcf5713194b21fe
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "26abfb728ab9bf74e355a802a6a4b32e"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: SigningWorkflow
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":20,"TextId":"SigningWorkflowDisplayName"}
+  Description: {"NamespaceIndex":20,"TextId":"SigningWorkflowDescription"}
+  Children:
+  - Name: SigningWorkflow
+    Type: FolderType
+    Children:
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=26f221199dc242d3c4fc679e939e7327
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=30221b5fae81111f5c1f63984869a65b
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=75af5a66346b7424d70436b89008a733
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=7304b9dd4115f22754533f88c4f03d94
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=c484272d1d6604045b1fffaed93883c0
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=1cff25d0dc4011d236f9dc31bda73133
+    - Name: SigningController
+      Id: g=6f7ae694e7864ca0167825040e112ca2
+      Type: SigningController
+      Children:
+      - Name: UsersAllowedToSign
+        Type: BaseObjectType
+      - Name: GroupsAllowedToSign
+        Type: BaseObjectType
+      - Name: RolesAllowedToSign
+        Type: BaseObjectType
+      - Name: UsersAllowedToDoubleSign
+        Type: BaseObjectType
+      - Name: GroupsAllowedToDoubleSign
+        Type: BaseObjectType
+      - Name: RolesAllowedToDoubleSign
+        Type: BaseObjectType
+      - Class: Reference
+        Target: ns=21;i=41
+        Direction: Forward
+      - Class: Reference
+        Target: ns=21;i=44
+        Direction: Forward
+      - Class: Reference
+        Target: ns=21;i=47
+        Direction: Forward
+      - Class: Reference
+        Target: ns=21;i=50
+        Direction: Forward
+      - Name: WorkflowStartedEventHandler
+        Type: EventHandler
+        Children:
+        - Name: ListenEventType
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/EventTypes/BaseEventType/WorkflowStartedEvent"
+        - Name: MethodsToCall
+          Type: BaseObjectType
+          Children:
+          - Name: MethodContainer
+            Type: BaseObjectType
+            Children:
+            - Name: ns=2;ObjectPointer
+              Type: NodePointer
+              DataType: NodeId
+              Children:
+              - Name: Kind
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType"
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../../../../Commands/UICommands@NodeId"
+                Children:
+                - Name: Mode
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  Value: 2
+            - Name: ns=2;Method
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "OpenDialog"
+            - Name: InputArguments
+              Type: BaseObjectType
+              Children:
+              - Name: Dialog
+                Type: BaseDataVariableType
+                DataType: NodeId
+                Description: {"NamespaceIndex":20,"TextId":"OpenDialogDialogDescription"}
+                Value: "/Objects/Misc/Types/AuditDialogBox"
+              - Name: AliasNode
+                Type: BaseDataVariableType
+                DataType: NodeId
+                Description: {"NamespaceIndex":20,"TextId":"OpenDialogAliasNodeDescription"}
+                ValueRank: ScalarOrOneDimension
+                Value: "/Objects/Misc/Items/SigningWorkflow/SigningWorkflow/SigningController"
+              - Name: Item
+                Type: BaseDataVariableType
+                DataType: NodeId
+                Description: {"NamespaceIndex":20,"TextId":"OpenDialogItemDescription"}
+                Children:
+                - Name: DynamicLink
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "../../../../EventArguments/SessionId/Window@Pointer"
+                  Children:
+                  - Name: Mode
+                    Type: BaseVariableType
+                    DataType: DynamicLinkMode
+                    Value: 2
+            - Name: OutputArguments
+              Type: BaseObjectType
+              Children:
+              - Name: DialogNodeId
+                Type: BaseDataVariableType
+                DataType: NodeId
+                Description: {"NamespaceIndex":20,"TextId":"OpenDialogDialogNodeIdDescription"}
+        - Name: EventArguments
+          Type: WorkflowStartedEvent
+          Children:
+          - Name: NodeId
+            Type: PropertyType
+            DataType: NodeId
+          - Name: WorkflowType
+            Type: PropertyType
+            DataType: WorkflowType
+          - Name: SessionId
+            Type: PropertyType
+            DataType: NodeId
+          - Name: EventId
+            Type: PropertyType
+            DataType: ByteString
+          - Name: EventType
+            Type: PropertyType
+            DataType: NodeId
+          - Name: SourceNode
+            Type: PropertyType
+            DataType: NodeId
+          - Name: SourceName
+            Type: PropertyType
+            DataType: String
+          - Name: Time
+            Type: PropertyType
+            DataType: UtcTime
+          - Name: ReceiveTime
+            Type: PropertyType
+            DataType: UtcTime
+          - Name: Message
+            Type: PropertyType
+            DataType: LocalizedText
+          - Name: Severity
+            Type: PropertyType
+            DataType: UInt16
+      - Name: DefaultWorkflowType
+        Type: PropertyType
+        DataType: WorkflowType
+    - Name: SigningEventLogger
+      Type: EventLogger
+      Children:
+      - Name: Enabled
+        Type: PropertyType
+        DataType: Boolean
+        Value: true
+      - Name: Store
+        Type: NodePointer
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/Store"
+      - Name: EventConfigurations
+        Type: BaseObjectType
+        Children:
+        - Name: EventConfiguration1
+          Type: EventConfiguration
+          Children:
+          - Name: EventType
+            Type: NodePointer
+            DataType: NodeId
+            ReferenceType: HasProperty
+            Value: "/Types/EventTypes/BaseEventType/AuditEventType/AuditSigningWorkflowEvent/AuditSigningWorkflowCompletedEvent"
+            Children:
+            - Name: Kind
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/EventTypes/BaseEventType"
+        - Name: EventConfiguration2
+          Type: EventConfiguration
+          Children:
+          - Name: EventType
+            Type: NodePointer
+            DataType: NodeId
+            ReferenceType: HasProperty
+            Value: "/Types/EventTypes/BaseEventType/AuditEventType/AuditSigningWorkflowEvent/AuditSigningWorkflowStartedEvent"
+            Children:
+            - Name: Kind
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/EventTypes/BaseEventType"
+      - Name: EventFieldPaths
+        Type: BaseObjectType
+        Children:
+        - Name: ActionTimeStamp
+          Type: EventFieldPath
+          DataType: NodePath
+          Value: "/0:ActionTimeStamp"
+        - Name: NewValue
+          Type: EventFieldPath
+          DataType: NodePath
+          Value: "/0:NewValue"
+        - Name: OldValue
+          Type: EventFieldPath
+          DataType: NodePath
+          Value: "/0:OldValue"
+        - Name: ClientUserNote
+          Type: EventFieldPath
+          DataType: NodePath
+          Value: "/21:ClientUserNote"
+        - Name: SignResult
+          Type: EventFieldPath
+          DataType: NodePath
+          Value: "/21:SignResult"
+        - Name: WorkflowType
+          Type: EventFieldPath
+          DataType: NodePath
+          Value: "/21:WorkflowType"
+        - Name: SourceName
+          Type: EventFieldPath
+          DataType: NodePath
+          Value: "/0:SourceName"
+        - Name: SecondClientUserNote
+          Type: EventFieldPath
+          DataType: NodePath
+          Value: "/21:SecondClientUserNote"
+        - Name: ClientUserId
+          Type: EventFieldPath
+          DataType: NodePath
+          Value: "/0:ClientUserId"
+      - Name: EventArguments
+        Type: BaseObjectType
+        Children:
+        - Name: EventTypeId
+          Type: BaseDataVariableType
+          DataType: NodeId
+        - Name: ActionTimeStamp
+          Type: BaseDataVariableType
+          DataType: UtcTime
+        - Name: NewValue
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+        - Name: OldValue
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+        - Name: ClientUserNote
+          Type: BaseDataVariableType
+          DataType: String
+        - Name: SignResult
+          Type: BaseDataVariableType
+          DataType: SignResult
+        - Name: WorkflowType
+          Type: BaseDataVariableType
+          DataType: WorkflowType
+        - Name: SourceName
+          Type: BaseDataVariableType
+          DataType: String
+        - Name: SecondClientUserNote
+          Type: BaseDataVariableType
+          DataType: String
+        - Name: ClientUserId
+          Type: BaseDataVariableType
+          DataType: String
+      - Name: EventFieldsToLog
+        Type: BaseObjectType
+        Children:
+        - Name: ActionTimeStamp
+          Type: EventFieldToLog
+          DataType: UtcTime
+          Children:
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../EventArguments/ActionTimeStamp"
+        - Name: SourceName
+          Type: EventFieldToLog
+          DataType: String
+          Children:
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../EventArguments/SourceName"
+        - Name: OldValue
+          Type: EventFieldToLog
+          DataType: String
+          Children:
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../EventArguments/OldValue"
+        - Name: NewValue
+          Type: EventFieldToLog
+          DataType: String
+          Children:
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../EventArguments/NewValue"
+        - Name: WorkflowType
+          Type: EventFieldToLog
+          DataType: WorkflowType
+          Children:
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../EventArguments/WorkflowType"
+        - Name: SignResult
+          Type: EventFieldToLog
+          DataType: SignResult
+          Children:
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../EventArguments/SignResult"
+        - Name: ClientUserId
+          Type: EventFieldToLog
+          DataType: String
+          Children:
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../EventArguments/ClientUserId"
+        - Name: ClientUserNote
+          Type: EventFieldToLog
+          DataType: String
+          Children:
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../EventArguments/ClientUserNote"
+        - Name: SecondClientUserNote
+          Type: EventFieldToLog
+          DataType: String
+          Children:
+          - Name: DynamicLink
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../EventArguments/SecondClientUserNote"
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "efc758a9b1f5ac6dae576db34dc83e0e"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: AlarmsEventLogger
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":20,"TextId":"AlarmsEventLoggerDisplayName"}
+  Description: {"NamespaceIndex":20,"TextId":"AlarmsEventLoggerDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=ffa2e00e0747415575090bc8305e0dad
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "df6233508c9f71867893e1293298fdb7"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: RuntimeOutputLogger
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":20,"TextId":"RuntimeOutputLoggerDisplayName"}
+  Description: {"NamespaceIndex":20,"TextId":"RuntimeOutputLoggerDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "9640a64f717c2d3fee5cdc48cac44b69"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=20f73283d3492c913b0d848400417765

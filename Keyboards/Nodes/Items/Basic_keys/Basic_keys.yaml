@@ -1,0 +1,18 @@
+Name: Basic keys
+Type: FolderType
+Children:
+- Class: Reference
+  Type: HasOwnedType
+  Target: g=f6bd4d6681af137d2e344e3cd5473769
+- Class: Reference
+  Type: HasOwnedType
+  Target: g=68005f4547c805f17141ec752912831e
+- Class: Reference
+  Type: HasOwnedType
+  Target: g=96b70a31ce8907d97f4e93334bb42cd0
+- Class: Reference
+  Type: HasOwnedType
+  Target: g=2e651e55eaf18d0e57db6ff0b8a43b2f
+- Class: Reference
+  Type: HasOwnedType
+  Target: g=6641300c2072d9b10f3d506cd64910c4

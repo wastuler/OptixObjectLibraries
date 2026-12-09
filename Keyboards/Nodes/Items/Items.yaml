@@ -1,0 +1,33 @@
+Name: Items
+Type: FolderType
+Children:
+- Name: Basic Keyboards
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":4,"TextId":"BasicKeyboardsDisplayName"}
+  Description: {"NamespaceIndex":4,"TextId":"BasicKeyboardsDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "680ca9fa8b0b7f55dd549caf92ba7f87"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Name: Basic Keyboards
+    Type: FolderType
+    Children:
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=564dbd25f6cd04dee15fac856be51ca8
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=17d339c3c9676ff620a6d6055f67fb96
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=328264b1f5f9455ddada6af3a4dad8c6
+    - Class: Reference
+      Type: HasOwnedType
+      Target: g=7e77ede6bdba65b1c27b38b4f0bf7543
+    - File: AlphaNumeric_panels/AlphaNumeric_panels.yaml
+    - File: Basic_keys/Basic_keys.yaml

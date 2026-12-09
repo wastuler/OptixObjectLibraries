@@ -1,0 +1,966 @@
+Name: AlarmTypes
+Type: FolderType
+Children:
+- Name: AlarmType_ExclusiveLevelAlarmWithEmailNotificationType
+  Id: g=ced0e2c618228cc86fc75d23e1359679
+  Supertype: ExclusiveLevelAlarmType
+  Children:
+  - Name: LimitState
+    Type: ExclusiveLimitStateMachineType
+    Children:
+    - Name: CurrentState
+      Type: FiniteStateVariableType
+      DataType: LocalizedText
+      Children:
+      - Name: Id
+        Type: PropertyType
+        DataType: NodeId
+  - Name: ActiveState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: InputNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SuppressedOrShelved
+    Type: PropertyType
+    DataType: Boolean
+  - Name: AckedState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Class: Reference
+    Target: ns=0;i=9111
+    Direction: Forward
+  - Name: ConditionClassId
+    Type: PropertyType
+    DataType: NodeId
+  - Name: ConditionClassName
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: ConditionName
+    Type: PropertyType
+    DataType: String
+    AccessLevel: Read
+  - Name: BranchId
+    Type: PropertyType
+    DataType: NodeId
+    AccessLevel: Read
+  - Name: Retain
+    Type: PropertyType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: EnabledState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: Quality
+    Type: ConditionVariableType
+    DataType: StatusCode
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: LastSeverity
+    Type: ConditionVariableType
+    DataType: UInt16
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: Comment
+    Type: ConditionVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: ClientUserId
+    Type: PropertyType
+    DataType: String
+    ReferenceType: HasComponent
+  - Class: Reference
+    Target: ns=0;i=9027
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9028
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9029
+    Direction: Forward
+  - Name: EventId
+    Type: PropertyType
+    DataType: ByteString
+  - Name: EventType
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceName
+    Type: PropertyType
+    DataType: String
+  - Name: Time
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: ReceiveTime
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: Message
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: Severity
+    Type: PropertyType
+    DataType: UInt16
+  - Name: EmailUser
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+  - Name: EmailSender
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+- Name: AlarmType_ExclusiveDeviationAlarmWithEmailNotificationType
+  Id: g=e7ff5bf367ad0a7561cef4ff1661e79f
+  Supertype: ExclusiveDeviationAlarmType
+  Children:
+  - Name: SetpointNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: LimitState
+    Type: ExclusiveLimitStateMachineType
+    Children:
+    - Name: CurrentState
+      Type: FiniteStateVariableType
+      DataType: LocalizedText
+      Children:
+      - Name: Id
+        Type: PropertyType
+        DataType: NodeId
+  - Name: ActiveState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: InputNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SuppressedOrShelved
+    Type: PropertyType
+    DataType: Boolean
+  - Name: AckedState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Class: Reference
+    Target: ns=0;i=9111
+    Direction: Forward
+  - Name: ConditionClassId
+    Type: PropertyType
+    DataType: NodeId
+  - Name: ConditionClassName
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: ConditionName
+    Type: PropertyType
+    DataType: String
+    AccessLevel: Read
+  - Name: BranchId
+    Type: PropertyType
+    DataType: NodeId
+    AccessLevel: Read
+  - Name: Retain
+    Type: PropertyType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: EnabledState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: Quality
+    Type: ConditionVariableType
+    DataType: StatusCode
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: LastSeverity
+    Type: ConditionVariableType
+    DataType: UInt16
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: Comment
+    Type: ConditionVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: ClientUserId
+    Type: PropertyType
+    DataType: String
+    ReferenceType: HasComponent
+  - Class: Reference
+    Target: ns=0;i=9027
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9028
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9029
+    Direction: Forward
+  - Name: EventId
+    Type: PropertyType
+    DataType: ByteString
+  - Name: EventType
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceName
+    Type: PropertyType
+    DataType: String
+  - Name: Time
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: ReceiveTime
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: Message
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: Severity
+    Type: PropertyType
+    DataType: UInt16
+  - Name: EmailSender
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+  - Name: EmailUser
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+- Name: AlarmType_ExclusiveRateOfChangeAlarmWithEmailNotificationType
+  Id: g=f4a26042c28dbcfc2ecdae7553546fe9
+  Supertype: ExclusiveRateOfChangeAlarmType
+  Children:
+  - Name: LimitState
+    Type: ExclusiveLimitStateMachineType
+    Children:
+    - Name: CurrentState
+      Type: FiniteStateVariableType
+      DataType: LocalizedText
+      Children:
+      - Name: Id
+        Type: PropertyType
+        DataType: NodeId
+  - Name: ActiveState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: InputNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SuppressedOrShelved
+    Type: PropertyType
+    DataType: Boolean
+  - Name: AckedState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Class: Reference
+    Target: ns=0;i=9111
+    Direction: Forward
+  - Name: ConditionClassId
+    Type: PropertyType
+    DataType: NodeId
+  - Name: ConditionClassName
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: ConditionName
+    Type: PropertyType
+    DataType: String
+    AccessLevel: Read
+  - Name: BranchId
+    Type: PropertyType
+    DataType: NodeId
+    AccessLevel: Read
+  - Name: Retain
+    Type: PropertyType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: EnabledState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: Quality
+    Type: ConditionVariableType
+    DataType: StatusCode
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: LastSeverity
+    Type: ConditionVariableType
+    DataType: UInt16
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: Comment
+    Type: ConditionVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: ClientUserId
+    Type: PropertyType
+    DataType: String
+    ReferenceType: HasComponent
+  - Class: Reference
+    Target: ns=0;i=9027
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9028
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9029
+    Direction: Forward
+  - Name: EventId
+    Type: PropertyType
+    DataType: ByteString
+  - Name: EventType
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceName
+    Type: PropertyType
+    DataType: String
+  - Name: Time
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: ReceiveTime
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: Message
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: Severity
+    Type: PropertyType
+    DataType: UInt16
+  - Name: EmailSender
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+  - Name: EmailUser
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+- Name: AlarmType_NonExclusiveLevelAlarmWithEmailNotificationType
+  Id: g=b2c930a22c1ea2333bb52a8f6e38445f
+  Supertype: NonExclusiveLevelAlarmType
+  Children:
+  - Name: ActiveState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: InputNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SuppressedOrShelved
+    Type: PropertyType
+    DataType: Boolean
+  - Name: AckedState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Class: Reference
+    Target: ns=0;i=9111
+    Direction: Forward
+  - Name: ConditionClassId
+    Type: PropertyType
+    DataType: NodeId
+  - Name: ConditionClassName
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: ConditionName
+    Type: PropertyType
+    DataType: String
+    AccessLevel: Read
+  - Name: BranchId
+    Type: PropertyType
+    DataType: NodeId
+    AccessLevel: Read
+  - Name: Retain
+    Type: PropertyType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: EnabledState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: Quality
+    Type: ConditionVariableType
+    DataType: StatusCode
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: LastSeverity
+    Type: ConditionVariableType
+    DataType: UInt16
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: Comment
+    Type: ConditionVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: ClientUserId
+    Type: PropertyType
+    DataType: String
+    ReferenceType: HasComponent
+  - Class: Reference
+    Target: ns=0;i=9027
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9028
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9029
+    Direction: Forward
+  - Name: EventId
+    Type: PropertyType
+    DataType: ByteString
+  - Name: EventType
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceName
+    Type: PropertyType
+    DataType: String
+  - Name: Time
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: ReceiveTime
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: Message
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: Severity
+    Type: PropertyType
+    DataType: UInt16
+  - Name: EmailSender
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+  - Name: EmailUser
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+- Name: AlarmType_NonExclusiveDeviationAlarmWithEmailNotificationType
+  Id: g=2b385f6f91fe7ecda8fab703955fcf89
+  Supertype: NonExclusiveDeviationAlarmType
+  Children:
+  - Name: SetpointNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: ActiveState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: InputNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SuppressedOrShelved
+    Type: PropertyType
+    DataType: Boolean
+  - Name: AckedState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Class: Reference
+    Target: ns=0;i=9111
+    Direction: Forward
+  - Name: ConditionClassId
+    Type: PropertyType
+    DataType: NodeId
+  - Name: ConditionClassName
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: ConditionName
+    Type: PropertyType
+    DataType: String
+    AccessLevel: Read
+  - Name: BranchId
+    Type: PropertyType
+    DataType: NodeId
+    AccessLevel: Read
+  - Name: Retain
+    Type: PropertyType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: EnabledState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: Quality
+    Type: ConditionVariableType
+    DataType: StatusCode
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: LastSeverity
+    Type: ConditionVariableType
+    DataType: UInt16
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: Comment
+    Type: ConditionVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: ClientUserId
+    Type: PropertyType
+    DataType: String
+    ReferenceType: HasComponent
+  - Class: Reference
+    Target: ns=0;i=9027
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9028
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9029
+    Direction: Forward
+  - Name: EventId
+    Type: PropertyType
+    DataType: ByteString
+  - Name: EventType
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceName
+    Type: PropertyType
+    DataType: String
+  - Name: Time
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: ReceiveTime
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: Message
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: Severity
+    Type: PropertyType
+    DataType: UInt16
+  - Name: EmailSender
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+  - Name: EmailUser
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+- Name: AlarmType_NonExclusiveRateOfChangeAlarmWithEmailNotificationType
+  Id: g=2f93f34b59ba706565a7d514eeb7eb1b
+  Supertype: NonExclusiveRateOfChangeAlarmType
+  Children:
+  - Name: ActiveState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: InputNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SuppressedOrShelved
+    Type: PropertyType
+    DataType: Boolean
+  - Name: AckedState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Class: Reference
+    Target: ns=0;i=9111
+    Direction: Forward
+  - Name: ConditionClassId
+    Type: PropertyType
+    DataType: NodeId
+  - Name: ConditionClassName
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: ConditionName
+    Type: PropertyType
+    DataType: String
+    AccessLevel: Read
+  - Name: BranchId
+    Type: PropertyType
+    DataType: NodeId
+    AccessLevel: Read
+  - Name: Retain
+    Type: PropertyType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: EnabledState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: Quality
+    Type: ConditionVariableType
+    DataType: StatusCode
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: LastSeverity
+    Type: ConditionVariableType
+    DataType: UInt16
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: Comment
+    Type: ConditionVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: ClientUserId
+    Type: PropertyType
+    DataType: String
+    ReferenceType: HasComponent
+  - Class: Reference
+    Target: ns=0;i=9027
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9028
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9029
+    Direction: Forward
+  - Name: EventId
+    Type: PropertyType
+    DataType: ByteString
+  - Name: EventType
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceName
+    Type: PropertyType
+    DataType: String
+  - Name: Time
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: ReceiveTime
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: Message
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: Severity
+    Type: PropertyType
+    DataType: UInt16
+  - Name: EmailSender
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+  - Name: EmailUser
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+- Name: AlarmType_DigitalAlarmWithEmailNotification
+  Id: g=db4c825f7be8cf29d4b41c289201e54f
+  Supertype: OffNormalAlarmType
+  Children:
+  - Name: NormalState
+    Type: PropertyType
+    DataType: NodeId
+  - Name: ActiveState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: InputNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SuppressedOrShelved
+    Type: PropertyType
+    DataType: Boolean
+  - Name: AckedState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Class: Reference
+    Target: ns=0;i=9111
+    Direction: Forward
+  - Name: ConditionClassId
+    Type: PropertyType
+    DataType: NodeId
+  - Name: ConditionClassName
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: ConditionName
+    Type: PropertyType
+    DataType: String
+    AccessLevel: Read
+  - Name: BranchId
+    Type: PropertyType
+    DataType: NodeId
+    AccessLevel: Read
+  - Name: Retain
+    Type: PropertyType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: EnabledState
+    Type: TwoStateVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+    Children:
+    - Name: Id
+      Type: PropertyType
+      DataType: Boolean
+      AccessLevel: Read
+  - Name: Quality
+    Type: ConditionVariableType
+    DataType: StatusCode
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: LastSeverity
+    Type: ConditionVariableType
+    DataType: UInt16
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: Comment
+    Type: ConditionVariableType
+    DataType: LocalizedText
+    Children:
+    - Name: SourceTimestamp
+      Type: PropertyType
+      DataType: UtcTime
+  - Name: ClientUserId
+    Type: PropertyType
+    DataType: String
+    ReferenceType: HasComponent
+  - Class: Reference
+    Target: ns=0;i=9027
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9028
+    Direction: Forward
+  - Class: Reference
+    Target: ns=0;i=9029
+    Direction: Forward
+  - Name: EventId
+    Type: PropertyType
+    DataType: ByteString
+  - Name: EventType
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceNode
+    Type: PropertyType
+    DataType: NodeId
+  - Name: SourceName
+    Type: PropertyType
+    DataType: String
+  - Name: Time
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: ReceiveTime
+    Type: PropertyType
+    DataType: UtcTime
+  - Name: Message
+    Type: PropertyType
+    DataType: LocalizedText
+  - Name: Severity
+    Type: PropertyType
+    DataType: UInt16
+  - Name: EmailUser
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
+  - Name: EmailSender
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      ReferenceType: HasComponent
