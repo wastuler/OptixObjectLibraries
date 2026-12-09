@@ -1,0 +1,67 @@
+Name: Items
+Type: FolderType
+Children:
+- Name: FriendlyLight
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":9,"TextId":"FriendlyLightDisplayName"}
+  Description: {"NamespaceIndex":9,"TextId":"FriendlyLightDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=8439108cc2d018309ad6e02ec2d3731c
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "201506154dd72342305722824da541a6"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: FriendlyDark
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":9,"TextId":"FriendlyDarkDisplayName"}
+  Description: {"NamespaceIndex":9,"TextId":"FriendlyDarkDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=e1423ae11f6b1e96aac8baeb2b152a97
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "ece544ab344ba3cd518defa408e95765"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: MaterialDark
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":9,"TextId":"MaterialDarkDisplayName"}
+  Description: {"NamespaceIndex":9,"TextId":"MaterialDarkDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=045ff3cba8ef7bbe35380377dd4c162d
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "dda088ed224891ea3c936d00528ad3d2"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: ISAStyleSheet
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":9,"TextId":"ISAStyleSheetDisplayName"}
+  Description: {"NamespaceIndex":9,"TextId":"ISAStyleSheetDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "291eb61433ef49cdf19d53ae39ec9a6c"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 3
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=fbb98fc56b900dfc3f4d647bc28d061c

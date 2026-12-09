@@ -1,0 +1,26 @@
+Project:
+ Name: StyleSheets
+ GUID: 8f879552c67d48428e3c5ec6ef776800
+ ProjectNamespaceIndex: 9
+ DisplayName: ''
+ Description: ''
+ Company: ''
+ Copyright: ''
+ FormatVersion: 1
+ ProductVersion: 1.8
+ CoreVersion: 5.0
+ Dependencies:
+  2:
+   Uri: 'urn:FTOptix:UI'
+   Module: FTOptix.UI
+   Version: 22.0
+  5:
+   Uri: 'urn:FTOptix:HMIProject'
+   Module: FTOptix.HMIProject
+   Version: 11.0
+  7:
+   Uri: 'urn:FTOptix:CoreBase'
+   Module: FTOptix.CoreBase
+   Version: 6.1
+ Nodes:
+ - File: Nodes/StyleSheets.yaml
