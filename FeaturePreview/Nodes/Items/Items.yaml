@@ -1,0 +1,99 @@
+Name: Items
+Type: FolderType
+Children:
+- Name: FileSignVerify
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":4,"TextId":"FileSignVerifyDisplayName"}
+  Description: {"NamespaceIndex":4,"TextId":"FileSignVerifyDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=14408a0a8f1f43acf93a59a5ec032f12
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "bba3d7797b79bbb3b9d25b9499cc207a"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: MQTTLogic
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":4,"TextId":"MQTTLogicDisplayName"}
+  Description: {"NamespaceIndex":4,"TextId":"MQTTLogicDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=1a308d4227233d3fd030e0b2177ba1a1
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "8b72e46a8109906c789b05dee45baf97"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: EmbeddedDatabaseSpaceCalculator
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":4,"TextId":"EmbeddedDatabaseSpaceCalculatorDisplayName"}
+  Description: {"NamespaceIndex":4,"TextId":"EmbeddedDatabaseSpaceCalculatorDescription"}
+  Children:
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=40672f8d2e3137de04efc524caa0f196
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "6a40aebd9a2fefd88f6a98a9d7ba10c0"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+- Name: EmbeddedDatabaseTools
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":4,"TextId":"EmbeddedDatabaseToolsDisplayName"}
+  Description: {"NamespaceIndex":4,"TextId":"EmbeddedDatabaseToolsDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "94499123a875232aa39959d0834489c3"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=07d1f7eef231cd3449e644e1c0e3e158
+- Name: ImportExportTags
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":4,"TextId":"ImportExportPlcDisplayName"}
+  Description: {"NamespaceIndex":4,"TextId":"ImportExportPlcDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "6f2fca52948d7e013ab167ed8d845de4"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=4ad63ac825243a1935f4904b9caf7607
+- Name: SherlockOptix
+  Type: ObjectLibraryItem
+  DisplayName: {"NamespaceIndex":4,"TextId":"SherlockOptixDisplayName"}
+  Description: {"NamespaceIndex":4,"TextId":"SherlockOptixDescription"}
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "f0235633dfff3a78d4eb167386ffab8e"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Class: Reference
+    Type: HasOwnedType
+    Target: g=5c81160f5cf984b7af3cecc1a75ec798

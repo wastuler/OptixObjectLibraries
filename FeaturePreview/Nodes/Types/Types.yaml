@@ -1,0 +1,459 @@
+Name: Types
+Type: FolderType
+Children:
+- Name: FileSignVerify
+  Id: g=14408a0a8f1f43acf93a59a5ec032f12
+  Supertype: NetLogic
+  ReferenceType: HasComponent
+  Children:
+  - Name: PublicKey
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+  - Name: PrivateKey
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+  - Class: Method
+    Name: SignFile
+    Children:
+    - Name: ns=0;InputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"filePath","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: VerifyFileSignature
+    Children:
+    - Name: ns=0;InputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"filePath","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"signatureFilePath","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: OutputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"verifyResult","DataType":{"Id":1},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: GeneratePublicAndPrivateKey
+- Name: MQTTLogic
+  Id: g=1a308d4227233d3fd030e0b2177ba1a1
+  Supertype: NetLogic
+  ReferenceType: HasComponent
+  Children:
+  - Class: Method
+    Name: StartListeningToVariables
+  - Name: MqttServer
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: IPAddress
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "0.0.0.0"
+    - Name: Port
+      Type: BaseDataVariableType
+      DataType: UInt16
+      Value: 1883
+    - Name: UseSSL
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Children:
+      - Name: Certificate
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+      - Name: CertificatePassword
+        Type: BaseDataVariableType
+        DataType: Password
+    - Name: AutoStart
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+    - Name: UserAuthentication
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Children:
+      - Name: AuthorizedUsers
+        Type: BaseDataVariableType
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [0]
+    - Name: IsRunning
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: IsDebuggingMode
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: MaxNumberOfConnections
+      Type: BaseDataVariableType
+      DataType: Int32
+      Value: 10
+    - Name: NumberOfConnections
+      Type: BaseDataVariableType
+      DataType: Int32
+  - Name: MqttClient
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: IPAddress
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: Port
+      Type: BaseDataVariableType
+      DataType: UInt16
+    - Name: UseSSL
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Children:
+      - Name: CaCertificate
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+      - Name: ClientCertificate
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+      - Name: ClientCertificatePassword
+        Type: BaseDataVariableType
+        DataType: Password
+      - Name: AllowUntrustedCertificates
+        Type: BaseDataVariableType
+        DataType: Boolean
+    - Name: UserAuthentication
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Children:
+      - Name: AuthorizedUsers
+        Type: BaseDataVariableType
+        DataType: String
+        ValueRank: OneDimension
+        ArrayDimensions: [0]
+    - Name: IsRunning
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: IsDebuggingMode
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: ClientId
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: Connected
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: SentPackages
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: ReceivedPackages
+      Type: BaseDataVariableType
+      DataType: Int32
+  - Class: Method
+    Name: StartMQTTServer
+  - Name: Subscriber
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: LiveTags
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: LiveTagsFolder
+        Type: NodePointer
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+        - Name: NodeClass
+          Type: PropertyType
+          DataType: NodePointerNodeClass
+          ModellingRule: Optional
+      - Name: LiveTagsTopic
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: LastPackageTimestamp
+        Type: BaseDataVariableType
+        DataType: DateTime
+    - Name: StoreTables
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Children:
+      - Name: Store
+        Type: NodePointer
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/Store"
+      - Name: StoreTablesTopic
+        Type: BaseDataVariableType
+        DataType: String
+    - Name: CustomPayload
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Children:
+      - Name: CustomPayloadMessage
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "0"
+      - Name: CustomPayloadTopic
+        Type: BaseDataVariableType
+        DataType: String
+  - Name: Publisher
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Children:
+    - Name: LiveTags
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Children:
+      - Name: LiveTagsPeriod
+        Type: BaseDataVariableType
+        DataType: Duration
+      - Name: LiveTagsFolder
+        Type: NodePointer
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+        - Name: NodeClass
+          Type: PropertyType
+          DataType: NodePointerNodeClass
+          ModellingRule: Optional
+      - Name: LiveTagsTopic
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: QoS
+        Type: BaseDataVariableType
+        DataType: Int32
+      - Name: Retain
+        Type: BaseDataVariableType
+        DataType: Boolean
+    - Name: StoreTables
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Children:
+      - Name: Store
+        Type: NodePointer
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/Store"
+      - Name: TableNames
+        Type: BaseDataVariableType
+        DataType: Int32
+        Children:
+        - Name: Table1
+          Type: BaseDataVariableType
+          DataType: String
+        - Name: Table2
+          Type: BaseDataVariableType
+          DataType: String
+      - Name: PreserveData
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: MaximumItemsPerPacket
+        Type: BaseDataVariableType
+        DataType: Int32
+        Value: 20
+      - Name: MaximumPublishTime
+        Type: BaseDataVariableType
+        DataType: Duration
+        Value: "0:01:00:00.0000000"
+      - Name: MinimumPublishTime
+        Type: BaseDataVariableType
+        DataType: Duration
+        Value: "0:00:05:00.0000000"
+      - Name: StoreTablesTopic
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: QoS
+        Type: BaseDataVariableType
+        DataType: Int32
+      - Name: Retain
+        Type: BaseDataVariableType
+        DataType: Boolean
+      - Name: TablesPrefix
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: AllRows
+        Type: BaseDataVariableType
+        DataType: Boolean
+    - Name: CustomPayload
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Children:
+      - Name: CustomPayloadMessage
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "0"
+      - Name: CustomPayloadTopic
+        Type: BaseDataVariableType
+        DataType: String
+      - Name: CustomPayloadPeriod
+        Type: BaseDataVariableType
+        DataType: Duration
+      - Name: QoS
+        Type: BaseDataVariableType
+        DataType: Int32
+      - Name: Retain
+        Type: BaseDataVariableType
+        DataType: Boolean
+  - Class: Method
+    Name: FetchData
+  - Class: Method
+    Name: StartCustomPayload
+- Name: EmbeddedDatabaseSpaceCalculator
+  Id: g=40672f8d2e3137de04efc524caa0f196
+  Supertype: NetLogic
+  ReferenceType: HasComponent
+  Children:
+  - Name: BehaviourStartPriority
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Name: DataLoggerObject
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/DataLogger"
+  - Class: Method
+    Name: CalculateDataLoggerDiskOccupation
+  - Class: Method
+    Name: CalculateEmbeddedDatabaseDiskOccupation
+  - Name: EmbeddedDatabaseObject
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/Store/SQLiteStore"
+- Name: EmbeddedDatabaseTools
+  Id: g=07d1f7eef231cd3449e644e1c0e3e158
+  Supertype: NetLogic
+  ReferenceType: HasComponent
+  Children:
+  - Class: Method
+    Name: GetRelativeDatabasePath
+    Children:
+    - Name: ns=0;InputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"embeddedDatabaseNodeId","DataType":{"Id":17},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: ns=0;OutputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"path","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: GetAbsoluteDatabasePath
+    Children:
+    - Name: ns=0;InputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"embeddedDatabaseNodeId","DataType":{"Id":17},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: ns=0;OutputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"path","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: GetDatabaseSize
+    Children:
+    - Name: ns=0;InputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"embeddedDatabaseNodeId","DataType":{"Id":17},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: ns=0;OutputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"sizeBytes","DataType":{"Id":8},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"sizeKiloBytes","DataType":{"Id":8},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"sizeMegaBytes","DataType":{"Id":8},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: IsDatabaseInUse
+    Children:
+    - Name: ns=0;InputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"embeddedDatabaseNodeId","DataType":{"Id":17},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: ns=0;OutputArguments
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ModellingRule: None
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"inUse","DataType":{"Id":1},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+- Name: ImportExportTags
+  Id: g=4ad63ac825243a1935f4904b9caf7607
+  Supertype: NetLogic
+  ReferenceType: HasComponent
+  Children:
+  - Name: BehaviourStartPriority
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Class: Method
+    Name: ExportToCsv
+  - Name: StartingNode
+    Type: BaseDataVariableType
+    DataType: NodeId
+  - Class: Method
+    Name: ImportOrUpdateFromCsv
+  - Name: CsvPath
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    Value: "ns=4;%PROJECTDIR%/tags.csv"
+  - Name: ManageSubFolders
+    Type: BaseDataVariableType
+    DataType: Boolean
+- Name: SherlockOptix
+  Id: g=5c81160f5cf984b7af3cecc1a75ec798
+  Supertype: NetLogic
+  ReferenceType: HasComponent
+  Children:
+  - Name: BehaviourStartPriority
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Class: Method
+    Name: GetProjectDiagnostics
